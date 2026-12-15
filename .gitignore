@@ -6,6 +6,8 @@ dist/
 wheels/
 *.egg-info
 
+SB3*/
+
 # Virtual environments
 .venv
 
